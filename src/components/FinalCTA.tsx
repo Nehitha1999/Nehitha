@@ -1,4 +1,4 @@
-import { Calendar, Rocket } from 'lucide-react';
+import { Rocket } from 'lucide-react';
 import Reveal from './Reveal';
 
 export default function FinalCTA() {
@@ -19,9 +19,6 @@ export default function FinalCTA() {
             <div className="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a href="#contact" className="btn-primary w-full sm:w-auto">
                 <Rocket className="h-4 w-4" /> Start Your Project
-              </a>
-              <a href="#contact" className="btn-ghost w-full sm:w-auto">
-                <Calendar className="h-4 w-4" /> Schedule a Call
               </a>
             </div>
           </div>

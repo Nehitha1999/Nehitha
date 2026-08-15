@@ -13,7 +13,6 @@ import {
   Layers,
   Layout,
   LineChart,
-  Mail,
   Monitor,
   MousePointerClick,
   Palette,
@@ -369,14 +368,9 @@ export const highlights: string[] = [
 ];
 
 export const socials = {
-  // github: 'https://github.com/',
-  // linkedin: 'https://www.linkedin.com/',
-  email: 'mailto:nehitha2021@gmail.com',
   whatsapp: 'https://wa.me/917339691911',
 };
 
 export const whatsappLink = `${socials.whatsapp}?text=${encodeURIComponent(
   'Hello, I would like to discuss a project.'
 )}`;
-
-export { Mail };

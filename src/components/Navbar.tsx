@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Github, Linkedin, Mail, Menu, Sparkles, X } from 'lucide-react';
-import { socials } from '@/data/content';
+import { Menu, Sparkles, X } from 'lucide-react';
 
 const links = [
   { label: 'Home', href: '#home' },
@@ -64,24 +63,6 @@ export default function Navbar() {
         </ul>
 
         <div className="hidden items-center gap-2 lg:flex">
-          <a
-            href={socials.github}
-            target="_blank"
-            rel="noreferrer"
-            className="rounded-full border border-white/10 bg-white/5 p-2.5 text-white/80 transition hover:border-brand-300/60 hover:text-white"
-            aria-label="GitHub"
-          >
-            <Github className="h-4 w-4" />
-          </a>
-          <a
-            href={socials.linkedin}
-            target="_blank"
-            rel="noreferrer"
-            className="rounded-full border border-white/10 bg-white/5 p-2.5 text-white/80 transition hover:border-brand-300/60 hover:text-white"
-            aria-label="LinkedIn"
-          >
-            <Linkedin className="h-4 w-4" />
-          </a>
           <a href="#contact" className="btn-primary ml-1">
             Hire Me
           </a>
@@ -117,31 +98,6 @@ export default function Navbar() {
                   {l.label}
                 </a>
               ))}
-              <div className="mt-2 flex items-center gap-2 px-1">
-                <a
-                  href={socials.github}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="flex flex-1 items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-medium text-white"
-                >
-                  <Github className="h-4 w-4" /> GitHub
-                </a>
-                <a
-                  href={socials.linkedin}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="flex flex-1 items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-medium text-white"
-                >
-                  <Linkedin className="h-4 w-4" /> LinkedIn
-                </a>
-                <a
-                  href={socials.email}
-                  className="rounded-full border border-white/10 bg-white/5 p-2.5 text-white"
-                  aria-label="Email"
-                >
-                  <Mail className="h-4 w-4" />
-                </a>
-              </div>
               <a href="#contact" onClick={close} className="btn-primary mt-3 w-full">
                 Hire Me
               </a>
